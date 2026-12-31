@@ -1,0 +1,50 @@
+{
+  "name": "@modularmachinery/pi-voice",
+  "version": "0.1.1",
+  "description": "Local speech-to-text for pi: /voice records from the microphone and inserts a tinyasr transcript into the editor.",
+  "type": "module",
+  "keywords": [
+    "pi-package",
+    "pi",
+    "extension",
+    "voice",
+    "speech-to-text",
+    "stt",
+    "tinyasr"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/OnlyOneArthur/pi-voice.git"
+  },
+  "homepage": "https://pi.dev/packages/@modularmachinery/pi-voice",
+  "bugs": {
+    "url": "https://github.com/OnlyOneArthur/pi-voice/issues"
+  },
+  "pi": {
+    "extensions": [
+      "./index.js"
+    ]
+  },
+  "files": [
+    "index.js",
+    "bin",
+    "models",
+    "README.md",
+    "LICENSE",
+    "THIRD_PARTY_NOTICES.md",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "os": [
+    "linux"
+  ],
+  "cpu": [
+    "x64"
+  ]
+}
