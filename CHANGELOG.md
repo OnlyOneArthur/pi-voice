@@ -1,5 +1,9 @@
 # Changelog
 
+## [0.1.2]
+
+- Add `repository`, `homepage`, and `bugs` metadata pointing at the GitHub repo.
+
 ## [0.1.1]
 
 - Added `Alt+V` shortcut to start `/voice` with defaults (override with `PI_VOICE_SHORTCUT`, `none` disables).

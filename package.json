@@ -1,6 +1,6 @@
 {
   "name": "@modularmachinery/pi-voice",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Local speech-to-text for pi: /voice records from the microphone and inserts a tinyasr transcript into the editor.",
   "type": "module",
   "keywords": [
